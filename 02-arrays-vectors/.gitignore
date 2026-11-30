@@ -9,3 +9,5 @@
 *.dSYM
 *.out
 B23
+*.dSYM/
+*.out
